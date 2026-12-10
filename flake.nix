@@ -20,12 +20,7 @@
         wallpapers = pkgs.stdenv.mkDerivation {
           name = "tatumon-wallpapers";
 
-          src = pkgs.fetchFromGitHub {
-            owner = "TatuMon";
-            repo = "wallpapers";
-            rev = "58333b0a3a3d410c8112f3cb5542bbe7ddadcf55";
-            sha256 = "sha256-3XRJvnbrfjEqaaMb4m+EM5FX5AXMSPLuclYXHtGEsaE=";
-          };
+          src = ./images;
 
           dontBuild = true;
 
